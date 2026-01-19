@@ -1,0 +1,263 @@
+body {
+  margin: 0;
+  font-family: 'Cinzel Decorative', cursive;
+  padding: 10px;
+}
+
+.container > div {
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.container {
+  min-width: 320px;
+  min-height: 480px;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: 0.1fr 0.1fr 0.7fr 0.3fr 0.1fr;
+  height: 120vh;
+  gap: 10px;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  grid-column: 1 / 4;
+  position: relative;
+}
+
+.left-top {
+  grid-column: 1;
+  grid-row: 2 / 4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-top {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.main {
+  grid-column: 2;
+  grid-row: 3;
+  align-items: start;
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.main input, .main button {
+  margin: 5px;
+  padding: 8px;
+  border-radius: 4px;
+  font-family: 'Cinzel Decorative', cursive;
+}
+
+.main button {
+  background-color: #228B22;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.main button:hover {
+  background-color: #32CD32;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.form-row input {
+  flex: 1;
+  min-width: 100px;
+}
+
+.right {
+  grid-column: 3;
+  grid-row: 2 / span 3;
+}
+
+.left-bottom {
+  grid-column: 1 / span 2;
+  grid-row: 4;
+  background: #dfeeda;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  grid-column: 1 / 4;
+  grid-row: 5;
+  position: relative;
+}
+
+.x, .y {
+  position: absolute;
+  right: 10px;
+  top: center;
+  background: #228B22;
+  color: red;
+  border: none;
+  padding: 4px 12px;
+  font-size: clamp(2px, 2vw, 30px);
+  border-radius: 9999px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 20px;
+  gap: 15px;
+}
+
+.nav-button {
+  color: #228B22;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  font-size: clamp(10px, 2vw, 30px);
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 2s;
+}
+
+select {
+  padding: 8px 16px;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.5);
+  color: #228B22;
+  font-family: 'Cinzel Decorative', cursive;
+  cursor: pointer;
+}
+
+img {
+  width: 552px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* МОБІЛЬНА АДАПТАЦІЯ */
+
+@media screen and (max-width: 768px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+    padding: 5px;
+  }
+
+  .header, .left-top, .main-top, .main, .right, .left-bottom, .footer {
+    grid-column: auto;
+    grid-row: auto;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+  }
+
+  .header {
+    flex-direction: column;
+    padding: 15px 5px;
+  }
+
+  .header .x {
+    position: static;
+    margin-bottom: 10px;
+    font-size: 24px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+  }
+
+  .navbar a, .navbar select {
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+  }
+
+  .main-top {
+    order: 1;
+    text-align: center;
+  }
+
+  .left-top {
+    order: 2;
+  }
+
+  .main {
+    order: 3;
+  }
+
+  .right {
+    display: none;
+  }
+
+  .left-bottom {
+    order: 4;
+    display: none;
+  }
+
+  .footer {
+    order: 5;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+
+  .main p {
+    font-size: 18px;
+    text-align: justify;
+  }
+
+  .footer .y {
+    position: static;
+    font-size: 16px;
+  }
+}
+
+.grid-sizer,
+.grid-item {
+  width: 30%;
+}
+
+.grid {
+  width: 100%;
+}
+
+.grid-item {
+  background: rgba(255,255,255,0.85);
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.grid-item.highlight {
+  background: rgba(255,255,255,0.95);
+  border: 2px solid #007bff;
+}
+
+.grid:after {
+  content: '';
+  display: block;
+  clear: both;
+}

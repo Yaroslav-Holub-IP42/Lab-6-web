@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Poker Rules</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
+</head>
+<body>
+
+<style>
+  body { background-image: url('img/backgorund.png'); }
+  .background-small { background-image: url('img/backgorund-small.png'); }
+</style>
+
+<div class="container">
+
+  <div class="header">
+    <p class="x background-small">Poker Rules</p>
+
+    <div class="navbar">
+      <a href="index.html" class="nav-button background-small">Головна</a>
+      <select onchange="location = this.value;" class="nav-button background-small">
+        <option>Правила</option>
+        <option value="holdem.html">Техаський Холдем</option>
+        <option value="omaha.html">Омаха</option>
+        <option value="stud.html">Стад</option>
+        <option value="draw.html">Дро-покер</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="left-top">
+    <img src="img/rubashka.png">
+  </div>
+
+  <div class="main-top">
+    <h1>Дані з сервера (Masonry)</h1>
+  </div>
+
+  <div class="right"></div>
+
+  <div class="main">
+    <div class="grid">
+      <div class="grid-sizer"></div>
+    </div>
+  </div>
+
+  <div class="left-bottom"></div>
+
+  <div class="footer">
+    <p class="y background-small">Poker Rules</p>
+  </div>
+
+</div>
+
+<script src="js/view.js"></script>
+</body>
+</html>
